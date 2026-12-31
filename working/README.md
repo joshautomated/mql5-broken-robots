@@ -1,6 +1,6 @@
 # MQL5 code that runs
 
-61 small Expert Advisors for MetaTrader 5, one for each question. Every file was compiled with MetaEditor build 6410 without an error or a warning and run in the Strategy Tester. The pages show what each one printed and the mistake most people make first.
+100 small Expert Advisors for MetaTrader 5, one for each question. Every file was compiled with MetaEditor build 6410 without an error or a warning and run in the Strategy Tester. The pages show what each one printed and the mistake most people make first.
 
 [Look at them in your browser](https://joshautomated.com/mql5-code)
 
@@ -24,6 +24,13 @@
 | [Swing high and swing low](https://joshautomated.com/mql5-code/swing-high-and-swing-low) | [swing-high-and-swing-low.mq5](swing-high-and-swing-low.mq5) |
 | [Gap over the weekend](https://joshautomated.com/mql5-code/weekend-gap) | [weekend-gap.mq5](weekend-gap.mq5) |
 | [Heikin Ashi candles inside your robot](https://joshautomated.com/mql5-code/heikin-ashi) | [heikin-ashi.mq5](heikin-ashi.mq5) |
+| [Notice the breakout of the first hour](https://joshautomated.com/mql5-code/breakout-of-the-first-hour) | [breakout-of-the-first-hour.mq5](breakout-of-the-first-hour.mq5) |
+| [Notice a new day or a new week](https://joshautomated.com/mql5-code/new-day-and-new-week) | [new-day-and-new-week.mq5](new-day-and-new-week.mq5) |
+| [High and low of the first hours of the day](https://joshautomated.com/mql5-code/opening-range) | [opening-range.mq5](opening-range.mq5) |
+| [Count candles of the same color in a row](https://joshautomated.com/mql5-code/candles-in-a-row) | [candles-in-a-row.mq5](candles-in-a-row.mq5) |
+| [Find the nearest round number](https://joshautomated.com/mql5-code/nearest-round-number) | [nearest-round-number.mq5](nearest-round-number.mq5) |
+| [Recognise a doji](https://joshautomated.com/mql5-code/doji-candle) | [doji-candle.mq5](doji-candle.mq5) |
+| [Find candles with unusual volume](https://joshautomated.com/mql5-code/volume-above-average) | [volume-above-average.mq5](volume-above-average.mq5) |
 
 ## Indicators
 
@@ -42,6 +49,13 @@
 | [Supertrend inside your robot](https://joshautomated.com/mql5-code/supertrend) | [supertrend.mq5](supertrend.mq5) |
 | [VWAP of the day](https://joshautomated.com/mql5-code/vwap-of-the-day) | [vwap-of-the-day.mq5](vwap-of-the-day.mq5) |
 | [Last points of the ZigZag, with iCustom](https://joshautomated.com/mql5-code/zigzag-last-points) | [zigzag-last-points.mq5](zigzag-last-points.mq5) |
+| [Donchian channel: highest and lowest of N candles](https://joshautomated.com/mql5-code/donchian-channel) | [donchian-channel.mq5](donchian-channel.mq5) |
+| [Read the Parabolic SAR](https://joshautomated.com/mql5-code/parabolic-sar-values) | [parabolic-sar-values.mq5](parabolic-sar-values.mq5) |
+| [Read the CCI](https://joshautomated.com/mql5-code/cci-value) | [cci-value.mq5](cci-value.mq5) |
+| [Notice when the Bollinger Bands get narrow](https://joshautomated.com/mql5-code/bollinger-squeeze) | [bollinger-squeeze.mq5](bollinger-squeeze.mq5) |
+| [Is the moving average rising or falling](https://joshautomated.com/mql5-code/slope-of-a-moving-average) | [slope-of-a-moving-average.mq5](slope-of-a-moving-average.mq5) |
+| [Work out the pivot points of the day](https://joshautomated.com/mql5-code/pivot-points-of-the-day) | [pivot-points-of-the-day.mq5](pivot-points-of-the-day.mq5) |
+| [Do two markets move together](https://joshautomated.com/mql5-code/correlation-of-two-markets) | [correlation-of-two-markets.mq5](correlation-of-two-markets.mq5) |
 
 ## Trades
 
@@ -61,6 +75,17 @@
 | [Delete all pending orders of your robot](https://joshautomated.com/mql5-code/delete-pending-orders) | [delete-pending-orders.mq5](delete-pending-orders.mq5) |
 | [Is this a hedging or a netting account](https://joshautomated.com/mql5-code/hedging-or-netting) | [hedging-or-netting.mq5](hedging-or-netting.mq5) |
 | [May the robot trade at all](https://joshautomated.com/mql5-code/is-algo-trading-allowed) | [is-algo-trading-allowed.mq5](is-algo-trading-allowed.mq5) |
+| [Close only the buys, or only the sells](https://joshautomated.com/mql5-code/close-only-the-buys) | [close-only-the-buys.mq5](close-only-the-buys.mq5) |
+| [Close trades that are open too long](https://joshautomated.com/mql5-code/close-trades-after-n-hours) | [close-trades-after-n-hours.mq5](close-trades-after-n-hours.mq5) |
+| [Take half off at one times the risk](https://joshautomated.com/mql5-code/half-out-at-one-times-the-risk) | [half-out-at-one-times-the-risk.mq5](half-out-at-one-times-the-risk.mq5) |
+| [Trail the stop behind the last candles](https://joshautomated.com/mql5-code/trail-behind-the-last-candles) | [trail-behind-the-last-candles.mq5](trail-behind-the-last-candles.mq5) |
+| [Trail the stop with the ATR](https://joshautomated.com/mql5-code/trailing-stop-with-atr) | [trailing-stop-with-atr.mq5](trailing-stop-with-atr.mq5) |
+| [Add to a winning position](https://joshautomated.com/mql5-code/add-to-a-winning-trade) | [add-to-a-winning-trade.mq5](add-to-a-winning-trade.mq5) |
+| [Two orders, one cancels the other](https://joshautomated.com/mql5-code/one-order-cancels-the-other) | [one-order-cancels-the-other.mq5](one-order-cancels-the-other.mq5) |
+| [Only one trade a day](https://joshautomated.com/mql5-code/one-trade-per-day) | [one-trade-per-day.mq5](one-trade-per-day.mq5) |
+| [Tell your robot's trades from all others](https://joshautomated.com/mql5-code/magic-number) | [magic-number.mq5](magic-number.mq5) |
+| [One robot for several markets](https://joshautomated.com/mql5-code/one-robot-several-markets) | [one-robot-several-markets.mq5](one-robot-several-markets.mq5) |
+| [Close a trade when the signal turns](https://joshautomated.com/mql5-code/close-when-the-signal-turns) | [close-when-the-signal-turns.mq5](close-when-the-signal-turns.mq5) |
 
 ## Money and limits
 
@@ -74,8 +99,12 @@
 | [Is there enough margin for this order](https://joshautomated.com/mql5-code/margin-for-an-order) | [margin-for-an-order.mq5](margin-for-an-order.mq5) |
 | [Close everything at a profit in money](https://joshautomated.com/mql5-code/close-all-at-a-profit) | [close-all-at-a-profit.mq5](close-all-at-a-profit.mq5) |
 | [Largest drawdown of the account](https://joshautomated.com/mql5-code/largest-drawdown) | [largest-drawdown.mq5](largest-drawdown.mq5) |
+| [Stop everything when the equity falls too far](https://joshautomated.com/mql5-code/equity-stop) | [equity-stop.mq5](equity-stop.mq5) |
+| [Stop for the day when the goal is reached](https://joshautomated.com/mql5-code/daily-profit-target) | [daily-profit-target.mq5](daily-profit-target.mq5) |
+| [Pause after several losses in a row](https://joshautomated.com/mql5-code/pause-after-losses-in-a-row) | [pause-after-losses-in-a-row.mq5](pause-after-losses-in-a-row.mq5) |
+| [Add up the profit of one robot](https://joshautomated.com/mql5-code/profit-of-one-robot) | [profit-of-one-robot.mq5](profit-of-one-robot.mq5) |
 
-## Time and files
+## Time, files and everyday code
 
 | Question | File |
 |---|---|
@@ -89,9 +118,15 @@
 | [Average, largest, smallest and middle of a list](https://joshautomated.com/mql5-code/average-of-an-array) | [average-of-an-array.mq5](average-of-an-array.mq5) |
 | [A list to choose from in the settings](https://joshautomated.com/mql5-code/choice-in-the-settings) | [choice-in-the-settings.mq5](choice-in-the-settings.mq5) |
 | [Send a Telegram message](https://joshautomated.com/mql5-code/telegram-message) | [telegram-message.mq5](telegram-message.mq5) |
-
-## Good to know
-
-They are building blocks, no strategies. Some of them open trades only to have something to work on, so keep them in the Strategy Tester or on a practice account.
+| [Is the robot in the tester or on a chart](https://joshautomated.com/mql5-code/is-this-a-backtest) | [is-this-a-backtest.mq5](is-this-a-backtest.mq5) |
+| [Give the optimiser your own goal](https://joshautomated.com/mql5-code/own-criterion-for-the-optimiser) | [own-criterion-for-the-optimiser.mq5](own-criterion-for-the-optimiser.mq5) |
+| [Which time zone does my broker use](https://joshautomated.com/mql5-code/time-zone-of-the-broker) | [time-zone-of-the-broker.mq5](time-zone-of-the-broker.mq5) |
+| [Turn text into a time, and back](https://joshautomated.com/mql5-code/time-from-text) | [time-from-text.mq5](time-from-text.mq5) |
+| [Read a value out of JSON](https://joshautomated.com/mql5-code/read-a-value-from-json) | [read-a-value-from-json.mq5](read-a-value-from-json.mq5) |
+| [Write 1234567.8 as 1,234,567.80](https://joshautomated.com/mql5-code/number-with-thousands-separators) | [number-with-thousands-separators.mq5](number-with-thousands-separators.mq5) |
+| [Sort a list by one of its values](https://joshautomated.com/mql5-code/sort-a-list-of-structs) | [sort-a-list-of-structs.mq5](sort-a-list-of-structs.mq5) |
+| [Measure how long your code takes](https://joshautomated.com/mql5-code/how-long-does-my-code-take) | [how-long-does-my-code-take.mq5](how-long-does-my-code-take.mq5) |
+| [Random numbers that you can repeat](https://joshautomated.com/mql5-code/random-number) | [random-number.mq5](random-number.mq5) |
+| [Put your signal into a class](https://joshautomated.com/mql5-code/put-a-signal-into-a-class) | [put-a-signal-into-a-class.mq5](put-a-signal-into-a-class.mq5) |
 
 Free to use in your own robots (MIT). MetaTrader is a trademark of MetaQuotes Ltd.
