@@ -10,6 +10,9 @@ The messages are not from memory. Each pair was built with MetaEditor (build 641
 
 Newer builds of MetaEditor write `error 256: undeclared identifier 'Ask'`. Older ones wrote `'Ask' - undeclared identifier`. It is the same message.
 
+
+**Need code that works from the start?** [61 small robots that run](working/README.md), one for each question: a new candle, lot size from risk, trailing stop, closing all trades and more.
+
 ## It will not build
 
 | Message | What to do | Files |
